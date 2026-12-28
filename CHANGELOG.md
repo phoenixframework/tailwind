@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v0.5.3 (2026-12-28)
+
+* Fix Tailwind downloads from GitHub failing with `max_path_length_reached` by using OTP's default certificate chain depth.
+
 ## v0.5.2 (2026-10-24)
 
 * Allow larger response headers when downloading Tailwind (fixes `{:header_too_long, {:max, 10240}}` on OTP 27+)
